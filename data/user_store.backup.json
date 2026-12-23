@@ -1,0 +1,79 @@
+{
+  "accounts": {
+    "uid:1185717": {
+      "accountKey": "uid:1185717",
+      "userId": "1185717",
+      "mobile": "9508138703",
+      "email": "",
+      "firstName": "9508138703",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMTg1NzE3IiwiZGlkIjoiYWFmMzM1NzEtZGU4My00ZDg4LWIzMDUtMzJhOTdjNjQzOGUwIiwic2lkIjoiMTYzY2FjYzktNzQ3ZS00OTY1LTkzNTEtYWE0M2NhMzIzMmQ4IiwiaWF0IjoxNzk4MDE1OTA4LCJleHAiOjE3OTgwMzc1MDh9.B0LMptlKztmiGHSI8btjYqzjyuc7IPhMFoiDtqv6FLM",
+      "refreshToken": "u8zU-FksVYDxOQ3dBxGc-eBO_ci-q3NLBa4rY6wU-Sk",
+      "accessTokenExpiresAt": "2026-12-23T14:51:48.578Z",
+      "deviceId": "aaf33571-de83-4d88-b305-32a97c6438e0",
+      "enrolledIds": [
+        "720",
+        "721",
+        "722",
+        "723",
+        "735",
+        "736",
+        "519"
+      ],
+      "verifiedCourseIds": [
+        "720",
+        "721",
+        "722",
+        "723",
+        "735",
+        "736",
+        "519"
+      ],
+      "syncedBatches": [
+        {
+          "id": "720",
+          "title": "CLASS 10th CBSE – Free Classes | RWA CBSE Classes",
+          "thumbnail": "https://media-legacy.rojgarwithankit.co.in/digital-courses/media/images/19bd2bc02e97ea09ac4e-digital_courses/6c25a8a801b539f338ca-720/b22996be99698a93fb7c5bf7.jpeg",
+          "category": "RWA CBSE 9th & 10th",
+          "slug": "class-10th-cbse-free-classes-rwa-cbse-classes-741"
+        },
+        {
+          "id": "721",
+          "title": "CLASS 9th CBSE – Free Classes | RWA CBSE Classes",
+          "thumbnail": "https://media-legacy.rojgarwithankit.co.in/digital-courses/media/images/19bd2bc02e97ea09ac4e-digital_courses/4726232f02f2be1b17d0-721/3d010e5c75a6b3320f872bb8.jpeg",
+          "category": "RWA CBSE 9th & 10th",
+          "slug": "class-9th-cbse-free-classes-rwa-cbse-classes-742"
+        },
+        {
+          "id": "722",
+          "title": "CLASS 11th CBSE – Free Classes | RWA CBSE Classes",
+          "thumbnail": "https://media-legacy.rojgarwithankit.co.in/digital-courses/media/images/19bd2bc02e97ea09ac4e-digital_courses/2c99b7b96dedddc3ea02-722/cb225731baf6369905d24775.jpeg",
+          "category": "RWA CBSE 9th & 10th",
+          "slug": "class-11th-cbse-free-classes-rwa-cbse-classes-743"
+        },
+        {
+          "id": "723",
+          "title": "CLASS 12th CBSE – Free Classes | RWA CBSE Classes",
+          "thumbnail": "https://media-legacy.rojgarwithankit.co.in/digital-courses/media/images/19bd2bc02e97ea09ac4e-digital_courses/bf760e1d41a65e368dd4-723/242c091f32df11cfeac21677.jpeg",
+          "category": "RWA CBSE 9th & 10th",
+          "slug": "class-12th-cbse-free-classes-rwa-cbse-classes-744"
+        },
+        {
+          "id": "735",
+          "title": "RWA Bihar Board Class 11th Free batch",
+          "thumbnail": "https://media-legacy.rojgarwithankit.co.in/digital-courses/media/images/19bd2bc02e97ea09ac4e-digital_courses/efd24061f46543945590-735/124cbfb23bc8be860255619e.jpeg",
+          "category": "Bihar Board RWA",
+          "slug": "rwa-bihar-board-class-11th-free-batch-756"
+        },
+        {
+          "id": "736",
+          "title": "RWA Bihar Board Class 12th Free batch",
+          "thumbnail": "https://media-legacy.rojgarwithankit.co.in/digital-courses/media/images/19bd2bc02e97ea09ac4e-digital_courses/718f152d535962dda485-736/6171e73a2be0692c2d613563.jpeg",
+          "category": "Bihar Board RWA",
+          "slug": "rwa-bihar-board-class-12th-free-batch-757"
+        }
+      ],
+      "updatedAt": "2026-12-23T08:51:48.631Z"
+    }
+  },
+  "sessions": {}
+}
